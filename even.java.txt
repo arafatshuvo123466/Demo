@@ -1,0 +1,12 @@
+Import java.util.scanner;
+public class evennumber
+{ public static void main(string[]args)
+{int count=0
+fot(int i= 0; i<100; i++)
+{ if (i%2=0)
+{cout++;
+}
+}
+system.out.print("Total even numbeer between 0 to 100);
+}
+}
